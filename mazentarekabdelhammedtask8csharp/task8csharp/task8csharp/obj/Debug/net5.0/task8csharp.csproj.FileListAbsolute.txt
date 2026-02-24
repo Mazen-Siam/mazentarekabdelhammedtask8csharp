@@ -1,0 +1,15 @@
+D:\تسليم c#\task8csharp\task8csharp\bin\Debug\net5.0\task8csharp.exe
+D:\تسليم c#\task8csharp\task8csharp\bin\Debug\net5.0\task8csharp.deps.json
+D:\تسليم c#\task8csharp\task8csharp\bin\Debug\net5.0\task8csharp.runtimeconfig.json
+D:\تسليم c#\task8csharp\task8csharp\bin\Debug\net5.0\task8csharp.runtimeconfig.dev.json
+D:\تسليم c#\task8csharp\task8csharp\bin\Debug\net5.0\task8csharp.dll
+D:\تسليم c#\task8csharp\task8csharp\bin\Debug\net5.0\task8csharp.pdb
+D:\تسليم c#\task8csharp\task8csharp\obj\Debug\net5.0\task8csharp.GeneratedMSBuildEditorConfig.editorconfig
+D:\تسليم c#\task8csharp\task8csharp\obj\Debug\net5.0\task8csharp.AssemblyInfoInputs.cache
+D:\تسليم c#\task8csharp\task8csharp\obj\Debug\net5.0\task8csharp.AssemblyInfo.cs
+D:\تسليم c#\task8csharp\task8csharp\obj\Debug\net5.0\task8csharp.csproj.CoreCompileInputs.cache
+D:\تسليم c#\task8csharp\task8csharp\obj\Debug\net5.0\task8csharp.dll
+D:\تسليم c#\task8csharp\task8csharp\obj\Debug\net5.0\refint\task8csharp.dll
+D:\تسليم c#\task8csharp\task8csharp\obj\Debug\net5.0\task8csharp.pdb
+D:\تسليم c#\task8csharp\task8csharp\obj\Debug\net5.0\task8csharp.genruntimeconfig.cache
+D:\تسليم c#\task8csharp\task8csharp\obj\Debug\net5.0\ref\task8csharp.dll
